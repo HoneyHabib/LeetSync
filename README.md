@@ -1,2 +1,10 @@
-# LeetSync
-LeetSync helps developers effortlessly track their LeetCode progress by automatically pushing solved problems to a GitHub repository.  No manual copy-paste. No forgotten commits. Just clean, structured DSA practice backed by Git.
+
+# LeetCode Submissions
+
+![Easy](https://img.shields.io/badge/Easy-1-green)
+![Medium](https://img.shields.io/badge/Medium-0-orange)
+![Hard](https://img.shields.io/badge/Hard-0-red)
+
+| # | Title | Difficulty | Skills |
+|---|-------|------------|--------|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table |

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "submissions": [
+    {
+      "key": "1738349454-1755423671",
+      "submissionId": "1738349454",
+      "problemId": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Hash Table"
+      ],
+      "language": "javascript",
+      "timestamp": 1755423671,
+      "path": "problems/0001-two-sum/2025-08-17T09-41-11.000Z.js"
+    }
+  ]
+}
