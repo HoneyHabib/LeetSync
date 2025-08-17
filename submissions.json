@@ -15,6 +15,21 @@
       "language": "javascript",
       "timestamp": 1755423671,
       "path": "problems/0001-two-sum/2025-08-17T09-41-11.000Z.js"
+    },
+    {
+      "key": "1738442164-1755429957",
+      "submissionId": "1738442164",
+      "problemId": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "language": "javascript",
+      "timestamp": 1755429957,
+      "path": "problems/0121-best-time-to-buy-and-sell-stock/2025-08-17T11-25-57.000Z.js"
     }
   ]
 }
