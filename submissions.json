@@ -30,6 +30,22 @@
       "language": "javascript",
       "timestamp": 1755429957,
       "path": "problems/0121-best-time-to-buy-and-sell-stock/2025-08-17T11-25-57.000Z.js"
+    },
+    {
+      "key": "1740534698-1755587591",
+      "submissionId": "1740534698",
+      "problemId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "language": "javascript",
+      "timestamp": 1755587591,
+      "path": "problems/0217-contains-duplicate/2025-08-19T07-13-11.000Z.js"
     }
   ]
 }
