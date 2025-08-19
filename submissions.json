@@ -46,6 +46,22 @@
       "language": "javascript",
       "timestamp": 1755587591,
       "path": "problems/0217-contains-duplicate/2025-08-19T07-13-11.000Z.js"
+    },
+    {
+      "key": "1740789751-1755605099",
+      "submissionId": "1740789751",
+      "problemId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "language": "javascript",
+      "timestamp": 1755605099,
+      "path": "problems/0242-valid-anagram/2025-08-19T12-04-59.000Z.js"
     }
   ]
 }
