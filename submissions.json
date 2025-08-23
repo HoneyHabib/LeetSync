@@ -62,6 +62,24 @@
       "language": "javascript",
       "timestamp": 1755605099,
       "path": "problems/0242-valid-anagram/2025-08-19T12-04-59.000Z.js"
+    },
+    {
+      "key": "1745114721-1755933757",
+      "submissionId": "1745114721",
+      "problemId": "350",
+      "title": "Intersection of Two Arrays II",
+      "slug": "intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "language": "javascript",
+      "timestamp": 1755933757,
+      "path": "problems/0350-intersection-of-two-arrays-ii/2025-08-23T07-22-37.000Z.js"
     }
   ]
 }
