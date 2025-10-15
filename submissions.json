@@ -141,6 +141,22 @@
       "language": "javascript",
       "timestamp": 1760525991,
       "path": "problems/0344-reverse-string/2025-10-15T10-59-51.000Z.js"
+    },
+    {
+      "key": "1802505720-1760540566",
+      "submissionId": "1802505720",
+      "problemId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "language": "javascript",
+      "timestamp": 1760540566,
+      "path": "problems/0053-maximum-subarray/2025-10-15T15-02-46.000Z.js"
     }
   ]
 }
