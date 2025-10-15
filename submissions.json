@@ -95,6 +95,21 @@
       "language": "javascript",
       "timestamp": 1760520568,
       "path": "problems/0125-valid-palindrome/2025-10-15T09-29-28.000Z.js"
+    },
+    {
+      "key": "1802301754-1760523800",
+      "submissionId": "1802301754",
+      "problemId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Two Pointers"
+      ],
+      "language": "javascript",
+      "timestamp": 1760523800,
+      "path": "problems/0283-move-zeroes/2025-10-15T10-23-20.000Z.js"
     }
   ]
 }
