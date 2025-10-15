@@ -157,6 +157,24 @@
       "language": "javascript",
       "timestamp": 1760540566,
       "path": "problems/0053-maximum-subarray/2025-10-15T15-02-46.000Z.js"
+    },
+    {
+      "key": "1802560089-1760544037",
+      "submissionId": "1802560089",
+      "problemId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "language": "javascript",
+      "timestamp": 1760544037,
+      "path": "problems/0349-intersection-of-two-arrays/2025-10-15T16-00-37.000Z.js"
     }
   ]
 }
