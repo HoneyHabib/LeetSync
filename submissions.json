@@ -175,6 +175,21 @@
       "language": "javascript",
       "timestamp": 1760544037,
       "path": "problems/0349-intersection-of-two-arrays/2025-10-15T16-00-37.000Z.js"
+    },
+    {
+      "key": "1838513910-1763989283",
+      "submissionId": "1838513910",
+      "problemId": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "difficulty": "Easy",
+      "skills": [
+        "Two Pointers",
+        "String"
+      ],
+      "language": "javascript",
+      "timestamp": 1763989283,
+      "path": "problems/0125-valid-palindrome/2025-11-24T13-01-23.000Z.js"
     }
   ]
 }
