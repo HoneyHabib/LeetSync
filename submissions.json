@@ -190,6 +190,22 @@
       "language": "javascript",
       "timestamp": 1763989283,
       "path": "problems/0125-valid-palindrome/2025-11-24T13-01-23.000Z.js"
+    },
+    {
+      "key": "1840334137-1764170146",
+      "submissionId": "1840334137",
+      "problemId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "language": "javascript",
+      "timestamp": 1764170146,
+      "path": "problems/0053-maximum-subarray/2025-11-26T15-15-46.000Z.js"
     }
   ]
 }
