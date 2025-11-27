@@ -222,6 +222,22 @@
       "language": "javascript",
       "timestamp": 1764229176,
       "path": "problems/0560-subarray-sum-equals-k/2025-11-27T07-39-36.000Z.js"
+    },
+    {
+      "key": "1840954865-1764241268",
+      "submissionId": "1840954865",
+      "problemId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "language": "javascript",
+      "timestamp": 1764241268,
+      "path": "problems/0242-valid-anagram/2025-11-27T11-01-08.000Z.js"
     }
   ]
 }
