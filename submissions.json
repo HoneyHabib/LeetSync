@@ -206,6 +206,22 @@
       "language": "javascript",
       "timestamp": 1764170146,
       "path": "problems/0053-maximum-subarray/2025-11-26T15-15-46.000Z.js"
+    },
+    {
+      "key": "1840844005-1764229176",
+      "submissionId": "1840844005",
+      "problemId": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "language": "javascript",
+      "timestamp": 1764229176,
+      "path": "problems/0560-subarray-sum-equals-k/2025-11-27T07-39-36.000Z.js"
     }
   ]
 }
