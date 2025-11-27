@@ -238,6 +238,22 @@
       "language": "javascript",
       "timestamp": 1764241268,
       "path": "problems/0242-valid-anagram/2025-11-27T11-01-08.000Z.js"
+    },
+    {
+      "key": "1841047430-1764251227",
+      "submissionId": "1841047430",
+      "problemId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "language": "javascript",
+      "timestamp": 1764251227,
+      "path": "problems/0977-squares-of-a-sorted-array/2025-11-27T13-47-07.000Z.js"
     }
   ]
 }
