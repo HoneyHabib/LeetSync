@@ -302,6 +302,21 @@
       "language": "javascript",
       "timestamp": 1764858989,
       "path": "problems/0088-merge-sorted-array/2025-12-04T14-36-29.000Z.js"
+    },
+    {
+      "key": "1847013594-1764871202",
+      "submissionId": "1847013594",
+      "problemId": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Sliding Window"
+      ],
+      "language": "javascript",
+      "timestamp": 1764871202,
+      "path": "problems/0643-maximum-average-subarray-i/2025-12-04T18-00-02.000Z.js"
     }
   ]
 }
