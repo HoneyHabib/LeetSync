@@ -1,7 +1,7 @@
 
 # LeetCode Submissions
 
-![Easy](https://img.shields.io/badge/Easy-13-green)
+![Easy](https://img.shields.io/badge/Easy-14-green)
 ![Medium](https://img.shields.io/badge/Medium-3-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
@@ -23,3 +23,4 @@
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Array, Hash Table, Prefix Sum |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Array, Two Pointers, Sorting |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum |

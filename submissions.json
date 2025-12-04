@@ -254,6 +254,21 @@
       "language": "javascript",
       "timestamp": 1764251227,
       "path": "problems/0977-squares-of-a-sorted-array/2025-11-27T13-47-07.000Z.js"
+    },
+    {
+      "key": "1846683819-1764843578",
+      "submissionId": "1846683819",
+      "problemId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "language": "javascript",
+      "timestamp": 1764843578,
+      "path": "problems/0724-find-pivot-index/2025-12-04T10-19-38.000Z.js"
     }
   ]
 }
