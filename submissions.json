@@ -317,6 +317,22 @@
       "language": "javascript",
       "timestamp": 1764871202,
       "path": "problems/0643-maximum-average-subarray-i/2025-12-04T18-00-02.000Z.js"
+    },
+    {
+      "key": "1847062136-1764875103",
+      "submissionId": "1847062136",
+      "problemId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "difficulty": "Easy",
+      "skills": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "language": "javascript",
+      "timestamp": 1764875103,
+      "path": "problems/0020-valid-parentheses/2025-12-04T19-05-03.000Z.js"
     }
   ]
 }
