@@ -269,6 +269,23 @@
       "language": "javascript",
       "timestamp": 1764843578,
       "path": "problems/0724-find-pivot-index/2025-12-04T10-19-38.000Z.js"
+    },
+    {
+      "key": "1846712190-1764846479",
+      "submissionId": "1846712190",
+      "problemId": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "String",
+        "Queue",
+        "Counting"
+      ],
+      "language": "javascript",
+      "timestamp": 1764846479,
+      "path": "problems/0387-first-unique-character-in-a-string/2025-12-04T11-07-59.000Z.js"
     }
   ]
 }
