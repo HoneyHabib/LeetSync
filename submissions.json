@@ -395,6 +395,21 @@
       "language": "javascript",
       "timestamp": 1767466956,
       "path": "problems/0160-intersection-of-two-linked-lists/2026-01-03T19-02-36.000Z.js"
+    },
+    {
+      "key": "1873523489-1767468242",
+      "submissionId": "1873523489",
+      "problemId": "203",
+      "title": "Remove Linked List Elements",
+      "slug": "remove-linked-list-elements",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Recursion"
+      ],
+      "language": "javascript",
+      "timestamp": 1767468242,
+      "path": "problems/0203-remove-linked-list-elements/2026-01-03T19-24-02.000Z.js"
     }
   ]
 }
