@@ -348,6 +348,20 @@
       "language": "javascript",
       "timestamp": 1767464396,
       "path": "problems/0021-merge-two-sorted-lists/2026-01-03T18-19-56.000Z.js"
+    },
+    {
+      "key": "1873481019-1767464999",
+      "submissionId": "1873481019",
+      "problemId": "83",
+      "title": "Remove Duplicates from Sorted List",
+      "slug": "remove-duplicates-from-sorted-list",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List"
+      ],
+      "language": "javascript",
+      "timestamp": 1767464999,
+      "path": "problems/0083-remove-duplicates-from-sorted-list/2026-01-03T18-29-59.000Z.js"
     }
   ]
 }
