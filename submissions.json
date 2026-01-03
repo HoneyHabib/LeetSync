@@ -410,6 +410,21 @@
       "language": "javascript",
       "timestamp": 1767468242,
       "path": "problems/0203-remove-linked-list-elements/2026-01-03T19-24-02.000Z.js"
+    },
+    {
+      "key": "1873534135-1767469215",
+      "submissionId": "1873534135",
+      "problemId": "206",
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Recursion"
+      ],
+      "language": "javascript",
+      "timestamp": 1767469215,
+      "path": "problems/0206-reverse-linked-list/2026-01-03T19-40-15.000Z.js"
     }
   ]
 }
