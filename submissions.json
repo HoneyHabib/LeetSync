@@ -425,6 +425,23 @@
       "language": "javascript",
       "timestamp": 1767469215,
       "path": "problems/0206-reverse-linked-list/2026-01-03T19-40-15.000Z.js"
+    },
+    {
+      "key": "1873553321-1767471119",
+      "submissionId": "1873553321",
+      "problemId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Two Pointers",
+        "Stack",
+        "Recursion"
+      ],
+      "language": "javascript",
+      "timestamp": 1767471119,
+      "path": "problems/0234-palindrome-linked-list/2026-01-03T20-11-59.000Z.js"
     }
   ]
 }
