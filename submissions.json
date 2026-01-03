@@ -379,6 +379,22 @@
       "language": "javascript",
       "timestamp": 1767465692,
       "path": "problems/0141-linked-list-cycle/2026-01-03T18-41-32.000Z.js"
+    },
+    {
+      "key": "1873507972-1767466956",
+      "submissionId": "1873507972",
+      "problemId": "160",
+      "title": "Intersection of Two Linked Lists",
+      "slug": "intersection-of-two-linked-lists",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "javascript",
+      "timestamp": 1767466956,
+      "path": "problems/0160-intersection-of-two-linked-lists/2026-01-03T19-02-36.000Z.js"
     }
   ]
 }
