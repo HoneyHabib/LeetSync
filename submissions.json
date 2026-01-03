@@ -333,6 +333,21 @@
       "language": "javascript",
       "timestamp": 1764875103,
       "path": "problems/0020-valid-parentheses/2025-12-04T19-05-03.000Z.js"
+    },
+    {
+      "key": "1873470442-1767464396",
+      "submissionId": "1873470442",
+      "problemId": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Recursion"
+      ],
+      "language": "javascript",
+      "timestamp": 1767464396,
+      "path": "problems/0021-merge-two-sorted-lists/2026-01-03T18-19-56.000Z.js"
     }
   ]
 }
