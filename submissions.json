@@ -489,6 +489,26 @@
       "language": "javascript",
       "timestamp": 1767523685,
       "path": "problems/1290-convert-binary-number-in-a-linked-list-to-integer/2026-01-04T10-48-05.000Z.js"
+    },
+    {
+      "key": "1874173751-1767529094",
+      "submissionId": "1874173751",
+      "problemId": "3507",
+      "title": "Minimum Pair Removal to Sort Array I",
+      "slug": "minimum-pair-removal-to-sort-array-i",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Linked List",
+        "Heap (Priority Queue)",
+        "Simulation",
+        "Doubly-Linked List",
+        "Ordered Set"
+      ],
+      "language": "javascript",
+      "timestamp": 1767529094,
+      "path": "problems/3507-minimum-pair-removal-to-sort-array-i/2026-01-04T12-18-14.000Z.js"
     }
   ]
 }
