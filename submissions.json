@@ -474,6 +474,21 @@
       "language": "javascript",
       "timestamp": 1767522123,
       "path": "problems/0876-middle-of-the-linked-list/2026-01-04T10-22-03.000Z.js"
+    },
+    {
+      "key": "1874099951-1767523685",
+      "submissionId": "1874099951",
+      "problemId": "1290",
+      "title": "Convert Binary Number in a Linked List to Integer",
+      "slug": "convert-binary-number-in-a-linked-list-to-integer",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Math"
+      ],
+      "language": "javascript",
+      "timestamp": 1767523685,
+      "path": "problems/1290-convert-binary-number-in-a-linked-list-to-integer/2026-01-04T10-48-05.000Z.js"
     }
   ]
 }
