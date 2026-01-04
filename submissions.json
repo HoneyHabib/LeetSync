@@ -459,6 +459,21 @@
       "language": "javascript",
       "timestamp": 1767471451,
       "path": "problems/0234-palindrome-linked-list/2026-01-03T20-17-31.000Z.js"
+    },
+    {
+      "key": "1874078773-1767522123",
+      "submissionId": "1874078773",
+      "problemId": "876",
+      "title": "Middle of the Linked List",
+      "slug": "middle-of-the-linked-list",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "javascript",
+      "timestamp": 1767522123,
+      "path": "problems/0876-middle-of-the-linked-list/2026-01-04T10-22-03.000Z.js"
     }
   ]
 }
