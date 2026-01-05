@@ -540,6 +540,21 @@
       "language": "javascript",
       "timestamp": 1767557367,
       "path": "problems/0019-remove-nth-node-from-end-of-list/2026-01-04T20-09-27.000Z.js"
+    },
+    {
+      "key": "1875248242-1767615202",
+      "submissionId": "1875248242",
+      "problemId": "24",
+      "title": "Swap Nodes in Pairs",
+      "slug": "swap-nodes-in-pairs",
+      "difficulty": "Medium",
+      "skills": [
+        "Linked List",
+        "Recursion"
+      ],
+      "language": "javascript",
+      "timestamp": 1767615202,
+      "path": "problems/0024-swap-nodes-in-pairs/2026-01-05T12-13-22.000Z.js"
     }
   ]
 }
