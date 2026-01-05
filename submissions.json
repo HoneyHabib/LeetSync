@@ -585,6 +585,21 @@
       "language": "javascript",
       "timestamp": 1767631885,
       "path": "problems/0082-remove-duplicates-from-sorted-list-ii/2026-01-05T16-51-25.000Z.js"
+    },
+    {
+      "key": "1875666720-1767638011",
+      "submissionId": "1875666720",
+      "problemId": "86",
+      "title": "Partition List",
+      "slug": "partition-list",
+      "difficulty": "Medium",
+      "skills": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "javascript",
+      "timestamp": 1767638011,
+      "path": "problems/0086-partition-list/2026-01-05T18-33-31.000Z.js"
     }
   ]
 }
