@@ -2,7 +2,7 @@
 # LeetCode Submissions
 
 ![Easy](https://img.shields.io/badge/Easy-29-green)
-![Medium](https://img.shields.io/badge/Medium-6-orange)
+![Medium](https://img.shields.io/badge/Medium-7-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 | # | Title | Difficulty | Skills |
@@ -42,3 +42,4 @@
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List, Math, Recursion |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers |
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | Linked List, Recursion |
+| 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Linked List, Two Pointers |

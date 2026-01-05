@@ -555,6 +555,21 @@
       "language": "javascript",
       "timestamp": 1767615202,
       "path": "problems/0024-swap-nodes-in-pairs/2026-01-05T12-13-22.000Z.js"
+    },
+    {
+      "key": "1875408703-1767625222",
+      "submissionId": "1875408703",
+      "problemId": "61",
+      "title": "Rotate List",
+      "slug": "rotate-list",
+      "difficulty": "Medium",
+      "skills": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "javascript",
+      "timestamp": 1767625222,
+      "path": "problems/0061-rotate-list/2026-01-05T15-00-22.000Z.js"
     }
   ]
 }
