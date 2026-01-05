@@ -600,6 +600,20 @@
       "language": "javascript",
       "timestamp": 1767638011,
       "path": "problems/0086-partition-list/2026-01-05T18-33-31.000Z.js"
+    },
+    {
+      "key": "1875736543-1767643558",
+      "submissionId": "1875736543",
+      "problemId": "92",
+      "title": "Reverse Linked List II",
+      "slug": "reverse-linked-list-ii",
+      "difficulty": "Medium",
+      "skills": [
+        "Linked List"
+      ],
+      "language": "javascript",
+      "timestamp": 1767643558,
+      "path": "problems/0092-reverse-linked-list-ii/2026-01-05T20-05-58.000Z.js"
     }
   ]
 }
