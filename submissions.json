@@ -614,6 +614,21 @@
       "language": "javascript",
       "timestamp": 1767643558,
       "path": "problems/0092-reverse-linked-list-ii/2026-01-05T20-05-58.000Z.js"
+    },
+    {
+      "key": "1882161981-1768161544",
+      "submissionId": "1882161981",
+      "problemId": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Hash Table"
+      ],
+      "language": "javascript",
+      "timestamp": 1768161544,
+      "path": "problems/0001-two-sum/2026-01-11T19-59-04.000Z.js"
     }
   ]
 }
