@@ -629,6 +629,25 @@
       "language": "javascript",
       "timestamp": 1768161544,
       "path": "problems/0001-two-sum/2026-01-11T19-59-04.000Z.js"
+    },
+    {
+      "key": "1882742633-1768220164",
+      "submissionId": "1882742633",
+      "problemId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
+      ],
+      "language": "javascript",
+      "timestamp": 1768220164,
+      "path": "problems/0169-majority-element/2026-01-12T12-16-04.000Z.js"
     }
   ]
 }
