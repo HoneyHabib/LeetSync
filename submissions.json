@@ -648,6 +648,22 @@
       "language": "javascript",
       "timestamp": 1768220164,
       "path": "problems/0169-majority-element/2026-01-12T12-16-04.000Z.js"
+    },
+    {
+      "key": "1884160637-1768329566",
+      "submissionId": "1884160637",
+      "problemId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "language": "javascript",
+      "timestamp": 1768329566,
+      "path": "problems/0383-ransom-note/2026-01-13T18-39-26.000Z.js"
     }
   ]
 }
