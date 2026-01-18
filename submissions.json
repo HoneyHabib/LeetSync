@@ -664,6 +664,23 @@
       "language": "javascript",
       "timestamp": 1768329566,
       "path": "problems/0383-ransom-note/2026-01-13T18-39-26.000Z.js"
+    },
+    {
+      "key": "1888763870-1768731115",
+      "submissionId": "1888763870",
+      "problemId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "language": "javascript",
+      "timestamp": 1768731115,
+      "path": "problems/0049-group-anagrams/2026-01-18T10-11-55.000Z.js"
     }
   ]
 }
