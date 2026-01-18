@@ -681,6 +681,27 @@
       "language": "javascript",
       "timestamp": 1768731115,
       "path": "problems/0049-group-anagrams/2026-01-18T10-11-55.000Z.js"
+    },
+    {
+      "key": "1888810906-1768735094",
+      "submissionId": "1888810906",
+      "problemId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting",
+        "Quickselect"
+      ],
+      "language": "javascript",
+      "timestamp": 1768735094,
+      "path": "problems/0347-top-k-frequent-elements/2026-01-18T11-18-14.000Z.js"
     }
   ]
 }
