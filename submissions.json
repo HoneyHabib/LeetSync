@@ -729,6 +729,22 @@
       "language": "javascript",
       "timestamp": 1768740895,
       "path": "problems/2667-create-hello-world-function/2026-01-18T12-54-55.000Z.js"
+    },
+    {
+      "key": "1888904120-1768743356",
+      "submissionId": "1888904120",
+      "problemId": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Union-Find"
+      ],
+      "language": "javascript",
+      "timestamp": 1768743356,
+      "path": "problems/0128-longest-consecutive-sequence/2026-01-18T13-35-56.000Z.js"
     }
   ]
 }
