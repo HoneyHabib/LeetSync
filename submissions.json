@@ -717,6 +717,18 @@
       "language": "javascript",
       "timestamp": 1768739894,
       "path": "problems/1502-can-make-arithmetic-progression-from-sequence/2026-01-18T12-38-14.000Z.js"
+    },
+    {
+      "key": "1888876817-1768740895",
+      "submissionId": "1888876817",
+      "problemId": "2667",
+      "title": "Create Hello World Function",
+      "slug": "create-hello-world-function",
+      "difficulty": "Easy",
+      "skills": [],
+      "language": "javascript",
+      "timestamp": 1768740895,
+      "path": "problems/2667-create-hello-world-function/2026-01-18T12-54-55.000Z.js"
     }
   ]
 }

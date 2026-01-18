@@ -1,7 +1,7 @@
 
 # LeetCode Submissions
 
-![Easy](https://img.shields.io/badge/Easy-33-green)
+![Easy](https://img.shields.io/badge/Easy-34-green)
 ![Medium](https://img.shields.io/badge/Medium-12-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
@@ -52,3 +52,4 @@
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, String, Sorting |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect |
 | 1502 | [Can Make Arithmetic Progression From Sequence](https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/) | Easy | Array, Sorting |
+| 2667 | [Create Hello World Function](https://leetcode.com/problems/create-hello-world-function/) | Easy |  |
