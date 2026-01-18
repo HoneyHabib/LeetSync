@@ -702,6 +702,21 @@
       "language": "javascript",
       "timestamp": 1768735094,
       "path": "problems/0347-top-k-frequent-elements/2026-01-18T11-18-14.000Z.js"
+    },
+    {
+      "key": "1888865133-1768739894",
+      "submissionId": "1888865133",
+      "problemId": "1502",
+      "title": "Can Make Arithmetic Progression From Sequence",
+      "slug": "can-make-arithmetic-progression-from-sequence",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Sorting"
+      ],
+      "language": "javascript",
+      "timestamp": 1768739894,
+      "path": "problems/1502-can-make-arithmetic-progression-from-sequence/2026-01-18T12-38-14.000Z.js"
     }
   ]
 }
