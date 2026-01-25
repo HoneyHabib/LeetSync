@@ -1,7 +1,7 @@
 
 # LeetCode Submissions
 
-![Easy](https://img.shields.io/badge/Easy-35-green)
+![Easy](https://img.shields.io/badge/Easy-36-green)
 ![Medium](https://img.shields.io/badge/Medium-13-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
@@ -55,3 +55,4 @@
 | 2667 | [Create Hello World Function](https://leetcode.com/problems/create-hello-world-function/) | Easy |  |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Array, Hash Table, Union-Find |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table, String |
+| 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table, String |
