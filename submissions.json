@@ -790,6 +790,21 @@
       "language": "javascript",
       "timestamp": 1769351622,
       "path": "problems/0205-isomorphic-strings/2026-01-25T14-33-42.000Z.js"
+    },
+    {
+      "key": "1896592417-1769352471",
+      "submissionId": "1896592417",
+      "problemId": "290",
+      "title": "Word Pattern",
+      "slug": "word-pattern",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "String"
+      ],
+      "language": "javascript",
+      "timestamp": 1769352471,
+      "path": "problems/0290-word-pattern/2026-01-25T14-47-51.000Z.js"
     }
   ]
 }
