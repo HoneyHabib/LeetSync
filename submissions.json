@@ -745,6 +745,21 @@
       "language": "javascript",
       "timestamp": 1768743356,
       "path": "problems/0128-longest-consecutive-sequence/2026-01-18T13-35-56.000Z.js"
+    },
+    {
+      "key": "1896313186-1769332805",
+      "submissionId": "1896313186",
+      "problemId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "String"
+      ],
+      "language": "javascript",
+      "timestamp": 1769332805,
+      "path": "problems/0205-isomorphic-strings/2026-01-25T09-20-05.000Z.js"
     }
   ]
 }
