@@ -805,6 +805,22 @@
       "language": "javascript",
       "timestamp": 1769352471,
       "path": "problems/0290-word-pattern/2026-01-25T14-47-51.000Z.js"
+    },
+    {
+      "key": "1896650342-1769356466",
+      "submissionId": "1896650342",
+      "problemId": "299",
+      "title": "Bulls and Cows",
+      "slug": "bulls-and-cows",
+      "difficulty": "Medium",
+      "skills": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "language": "javascript",
+      "timestamp": 1769356466,
+      "path": "problems/0299-bulls-and-cows/2026-01-25T15-54-26.000Z.js"
     }
   ]
 }
