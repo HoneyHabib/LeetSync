@@ -837,6 +837,23 @@
       "language": "javascript",
       "timestamp": 1769522369,
       "path": "problems/0599-minimum-index-sum-of-two-lists/2026-01-27T13-59-29.000Z.js"
+    },
+    {
+      "key": "1899714497-1769600893",
+      "submissionId": "1899714497",
+      "problemId": "2352",
+      "title": "Equal Row and Column Pairs",
+      "slug": "equal-row-and-column-pairs",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Matrix",
+        "Simulation"
+      ],
+      "language": "javascript",
+      "timestamp": 1769600893,
+      "path": "problems/2352-equal-row-and-column-pairs/2026-01-28T11-48-13.000Z.js"
     }
   ]
 }

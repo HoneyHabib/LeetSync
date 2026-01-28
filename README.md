@@ -2,7 +2,7 @@
 # LeetCode Submissions
 
 ![Easy](https://img.shields.io/badge/Easy-39-green)
-![Medium](https://img.shields.io/badge/Medium-14-orange)
+![Medium](https://img.shields.io/badge/Medium-15-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 | # | Title | Difficulty | Skills |
@@ -60,3 +60,4 @@
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table, String |
 | 299 | [Bulls and Cows](https://leetcode.com/problems/bulls-and-cows/) | Medium | Hash Table, String, Counting |
 | 599 | [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) | Easy | Array, Hash Table, String |
+| 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | Medium | Array, Hash Table, Matrix, Simulation |
