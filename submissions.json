@@ -854,6 +854,21 @@
       "language": "javascript",
       "timestamp": 1769600893,
       "path": "problems/2352-equal-row-and-column-pairs/2026-01-28T11-48-13.000Z.js"
+    },
+    {
+      "key": "1909007075-1770288355",
+      "submissionId": "1909007075",
+      "problemId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "language": "javascript",
+      "timestamp": 1770288355,
+      "path": "problems/1480-running-sum-of-1d-array/2026-02-05T10-45-55.000Z.js"
     }
   ]
 }
