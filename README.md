@@ -2,7 +2,7 @@
 # LeetCode Submissions
 
 ![Easy](https://img.shields.io/badge/Easy-44-green)
-![Medium](https://img.shields.io/badge/Medium-16-orange)
+![Medium](https://img.shields.io/badge/Medium-17-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 | # | Title | Difficulty | Skills |
@@ -67,3 +67,4 @@
 | 2574 | [Left and Right Sum Differences](https://leetcode.com/problems/left-and-right-sum-differences/) | Easy | Array, Prefix Sum |
 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | Easy | Array, Math, Prefix Sum |
 | 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | Array, Hash Table, Math, Prefix Sum, Pigeonhole Principle |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum |

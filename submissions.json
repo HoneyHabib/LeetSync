@@ -949,6 +949,21 @@
       "language": "javascript",
       "timestamp": 1770406187,
       "path": "problems/0523-continuous-subarray-sum/2026-02-06T19-29-47.000Z.js"
+    },
+    {
+      "key": "1910680322-1770409112",
+      "submissionId": "1910680322",
+      "problemId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "language": "javascript",
+      "timestamp": 1770409112,
+      "path": "problems/0238-product-of-array-except-self/2026-02-06T20-18-32.000Z.js"
     }
   ]
 }
