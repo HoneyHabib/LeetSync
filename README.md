@@ -1,7 +1,7 @@
 
 # LeetCode Submissions
 
-![Easy](https://img.shields.io/badge/Easy-43-green)
+![Easy](https://img.shields.io/badge/Easy-44-green)
 ![Medium](https://img.shields.io/badge/Medium-15-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
@@ -65,3 +65,4 @@
 | 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Array, Design, Prefix Sum |
 | 2574 | [Left and Right Sum Differences](https://leetcode.com/problems/left-and-right-sum-differences/) | Easy | Array, Prefix Sum |
 | 2574 | [Left and Right Sum Differences](https://leetcode.com/problems/left-and-right-sum-differences/) | Easy | Array, Prefix Sum |
+| 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | Easy | Array, Math, Prefix Sum |
