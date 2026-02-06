@@ -885,6 +885,21 @@
       "language": "javascript",
       "timestamp": 1770289373,
       "path": "problems/0303-range-sum-query-immutable/2026-02-05T11-02-53.000Z.js"
+    },
+    {
+      "key": "1910164450-1770375442",
+      "submissionId": "1910164450",
+      "problemId": "2574",
+      "title": "Left and Right Sum Differences",
+      "slug": "left-and-right-sum-differences",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "language": "javascript",
+      "timestamp": 1770375442,
+      "path": "problems/2574-left-and-right-sum-differences/2026-02-06T10-57-22.000Z.js"
     }
   ]
 }
