@@ -964,6 +964,23 @@
       "language": "javascript",
       "timestamp": 1770409112,
       "path": "problems/0238-product-of-array-except-self/2026-02-06T20-18-32.000Z.js"
+    },
+    {
+      "key": "2061674335-1783597771",
+      "submissionId": "2061674335",
+      "problemId": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "String",
+        "Queue",
+        "Counting"
+      ],
+      "language": "javascript",
+      "timestamp": 1783597771,
+      "path": "problems/0387-first-unique-character-in-a-string/2026-07-09T11-49-31.000Z.js"
     }
   ]
 }
