@@ -996,6 +996,21 @@
       "language": "javascript",
       "timestamp": 1783761094,
       "path": "problems/0205-isomorphic-strings/2026-07-11T09-11-34.000Z.js"
+    },
+    {
+      "key": "2063930574-1783778295",
+      "submissionId": "2063930574",
+      "problemId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "language": "javascript",
+      "timestamp": 1783778295,
+      "path": "problems/0724-find-pivot-index/2026-07-11T13-58-15.000Z.js"
     }
   ]
 }
