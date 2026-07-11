@@ -981,6 +981,21 @@
       "language": "javascript",
       "timestamp": 1783597771,
       "path": "problems/0387-first-unique-character-in-a-string/2026-07-09T11-49-31.000Z.js"
+    },
+    {
+      "key": "2063689244-1783761094",
+      "submissionId": "2063689244",
+      "problemId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "String"
+      ],
+      "language": "javascript",
+      "timestamp": 1783761094,
+      "path": "problems/0205-isomorphic-strings/2026-07-11T09-11-34.000Z.js"
     }
   ]
 }
