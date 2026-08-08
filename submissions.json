@@ -1026,6 +1026,24 @@
       "language": "javascript",
       "timestamp": 1786202756,
       "path": "problems/1109-corporate-flight-bookings/2026-08-08T15-25-56.000Z.js"
+    },
+    {
+      "key": "2099386927-1786208948",
+      "submissionId": "2099386927",
+      "problemId": "1094",
+      "title": "Car Pooling",
+      "slug": "car-pooling",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Simulation",
+        "Prefix Sum"
+      ],
+      "language": "javascript",
+      "timestamp": 1786208948,
+      "path": "problems/1094-car-pooling/2026-08-08T17-09-08.000Z.js"
     }
   ]
 }
