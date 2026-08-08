@@ -1011,6 +1011,21 @@
       "language": "javascript",
       "timestamp": 1783778295,
       "path": "problems/0724-find-pivot-index/2026-07-11T13-58-15.000Z.js"
+    },
+    {
+      "key": "2099264471-1786202756",
+      "submissionId": "2099264471",
+      "problemId": "1109",
+      "title": "Corporate Flight Bookings",
+      "slug": "corporate-flight-bookings",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "language": "javascript",
+      "timestamp": 1786202756,
+      "path": "problems/1109-corporate-flight-bookings/2026-08-08T15-25-56.000Z.js"
     }
   ]
 }
