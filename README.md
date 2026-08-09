@@ -2,7 +2,7 @@
 # LeetCode Submissions
 
 ![Easy](https://img.shields.io/badge/Easy-47-green)
-![Medium](https://img.shields.io/badge/Medium-19-orange)
+![Medium](https://img.shields.io/badge/Medium-20-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 | # | Title | Difficulty | Skills |
@@ -73,3 +73,4 @@
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum |
 | 1109 | [Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | Medium | Array, Prefix Sum |
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum |
+| 1590 | [Make Sum Divisible by P](https://leetcode.com/problems/make-sum-divisible-by-p/) | Medium | Array, Hash Table, Prefix Sum |
