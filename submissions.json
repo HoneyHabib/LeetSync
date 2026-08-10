@@ -1060,6 +1060,23 @@
       "language": "javascript",
       "timestamp": 1786277391,
       "path": "problems/1590-make-sum-divisible-by-p/2026-08-09T12-09-51.000Z.js"
+    },
+    {
+      "key": "2101655220-1786372071",
+      "submissionId": "2101655220",
+      "problemId": "930",
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "language": "javascript",
+      "timestamp": 1786372071,
+      "path": "problems/0930-binary-subarrays-with-sum/2026-08-10T14-27-51.000Z.js"
     }
   ]
 }
