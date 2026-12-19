@@ -1092,6 +1092,22 @@
       "language": "javascript",
       "timestamp": 1797693507,
       "path": "problems/1929-concatenation-of-array/2026-12-19T15-18-27.000Z.js"
+    },
+    {
+      "key": "2220661512-1797697915",
+      "submissionId": "2220661512",
+      "problemId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "difficulty": "Easy",
+      "skills": [
+        "Math",
+        "String",
+        "Simulation"
+      ],
+      "language": "javascript",
+      "timestamp": 1797697915,
+      "path": "problems/0412-fizz-buzz/2026-12-19T16-31-55.000Z.js"
     }
   ]
 }
