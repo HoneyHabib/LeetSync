@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 280px;
+      padding: 12px;
+    }
+    button, select {
+      width: 100%;
+      margin-top: 8px;
+      padding: 8px;
+    }
+    .status {
+      margin-top: 10px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+  <h3>LeetSync</h3>
+
+  <div id="auth">
+    <button id="login">Sign in with GitHub</button>
+  </div>
+
+  <div id="app" style="display:none;">
+    <select id="repoSelect"></select>
+    <button id="sync">Sync Latest Submission</button>
+  </div>
+
+  <div id="status" class="status"></div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
