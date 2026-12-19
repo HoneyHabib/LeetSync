@@ -1,7 +1,7 @@
 
 # LeetCode Submissions
 
-![Easy](https://img.shields.io/badge/Easy-47-green)
+![Easy](https://img.shields.io/badge/Easy-48-green)
 ![Medium](https://img.shields.io/badge/Medium-21-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
@@ -75,3 +75,4 @@
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum |
 | 1590 | [Make Sum Divisible by P](https://leetcode.com/problems/make-sum-divisible-by-p/) | Medium | Array, Hash Table, Prefix Sum |
 | 930 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | Medium | Array, Hash Table, Sliding Window, Prefix Sum |
+| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array, Simulation |

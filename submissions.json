@@ -1077,6 +1077,21 @@
       "language": "javascript",
       "timestamp": 1786372071,
       "path": "problems/0930-binary-subarrays-with-sum/2026-08-10T14-27-51.000Z.js"
+    },
+    {
+      "key": "2220595530-1797693507",
+      "submissionId": "2220595530",
+      "problemId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Simulation"
+      ],
+      "language": "javascript",
+      "timestamp": 1797693507,
+      "path": "problems/1929-concatenation-of-array/2026-12-19T15-18-27.000Z.js"
     }
   ]
 }
