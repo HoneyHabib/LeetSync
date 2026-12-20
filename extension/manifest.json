@@ -1,18 +1,14 @@
 {
   "manifest_version": 3,
   "name": "LeetSync",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Sync LeetCode submissions to GitHub with original timestamps",
   "permissions": [
-    "cookies",
-    "storage",
-    "activeTab",
-    "tabs"
+    "cookies"
   ],
   "host_permissions": [
     "http://localhost:3000/*",
-    "https://leetcode.com/*",
-    "https://api.github.com/*"
+    "https://leetcode.com/*"
   ],
   "background": {
     "type": "module",
