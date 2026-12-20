@@ -1,7 +1,7 @@
 
 # LeetCode Submissions
 
-![Easy](https://img.shields.io/badge/Easy-49-green)
+![Easy](https://img.shields.io/badge/Easy-50-green)
 ![Medium](https://img.shields.io/badge/Medium-21-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
@@ -77,3 +77,4 @@
 | 930 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | Medium | Array, Hash Table, Sliding Window, Prefix Sum |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array, Simulation |
 | 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | Math, String, Simulation |
+| 83 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation |

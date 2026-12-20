@@ -1108,6 +1108,21 @@
       "language": "javascript",
       "timestamp": 1797697915,
       "path": "problems/0412-fizz-buzz/2026-12-19T16-31-55.000Z.js"
+    },
+    {
+      "key": "2221360812-1797788020",
+      "submissionId": "2221360812",
+      "problemId": "83",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "skills": [
+        "Math",
+        "Bit Manipulation"
+      ],
+      "language": "javascript",
+      "timestamp": 1797788020,
+      "path": "problems/0083-number-of-steps-to-reduce-a-number-to-zero/2026-12-20T17-33-40.000Z.js"
     }
   ]
 }
