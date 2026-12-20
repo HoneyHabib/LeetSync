@@ -1,276 +1,243 @@
+// leetcode.js
 
-const LEETCODE_BASE_URL = "https://leetcode.com";
+const LEETCODE_URL = "https://leetcode.com";
 
-export async function fetchLeetCodeSubmission() {
-  try {
-    console.log("[LeetSync] Starting LeetCode submission fetch...");
+export async function fetchLeetCodeSubmission({
+  syncedSubmissionIds = [],
+  onProgress = () => {}
+} = {}) {
+  const session = await getCookie("LEETCODE_SESSION");
+  const csrf = await getCookie("csrftoken");
 
-    const session = await getCookie("LEETCODE_SESSION");
-    const csrfToken = await getCookie("csrftoken");
-
-    if (!session || !csrfToken) {
-      throw new Error(
-        "LeetCode authentication cookies are missing. Log in to LeetCode and try again."
-      );
-    }
-
-    const headers = {
-      "Content-Type": "application/json",
-      "X-CSRFToken": csrfToken,
-      "Referer": `${LEETCODE_BASE_URL}/`,
-      "Origin": LEETCODE_BASE_URL
-    };
-
-    const problemsResponse = await fetch(
-      `${LEETCODE_BASE_URL}/api/problems/all/`,
-      {
-        method: "GET",
-        headers,
-        credentials: "include"
-      }
+  if (!session || !csrf) {
+    throw new Error(
+      "LeetCode session cookies not found. Please log in to LeetCode."
     );
-
-    if (!problemsResponse.ok) {
-      throw new Error(
-        `Failed to fetch solved problems. HTTP ${problemsResponse.status}`
-      );
-    }
-
-    const problemsData = await problemsResponse.json();
-
-    if (!Array.isArray(problemsData.stat_status_pairs)) {
-      throw new Error("Unexpected response from LeetCode problems API.");
-    }
-
-    const solvedProblems = problemsData.stat_status_pairs.filter(
-      problem => problem.status === "ac"
-    );
-
-    console.log(
-      `[LeetSync] Found ${solvedProblems.length} solved problems.`
-    );
-
-    const submissions = [];
-
-    for (const problem of solvedProblems) {
-      const titleSlug = problem.stat.question__title_slug;
-      const title = problem.stat.question__title;
-      const problemId = String(problem.stat.frontend_question_id);
-
-      try {
-        console.log(`[LeetSync] Processing ${title}...`);
-
-        // Fetch problem description and topic tags.
-        const questionData = await graphql(headers, {
-          query: `
-            query questionContent($titleSlug: String!) {
-              question(titleSlug: $titleSlug) {
-                content
-                difficulty
-                topicTags {
-                  name
-                }
-              }
-            }
-          `,
-          variables: {
-            titleSlug
-          }
-        });
-
-        const question = questionData?.data?.question;
-
-        if (!question) {
-          console.warn(
-            `[LeetSync] Could not retrieve problem details for ${title}`
-          );
-          continue;
-        }
-
-        const difficulty =
-          question.difficulty || getDifficulty(problem);
-
-        const skills = (question.topicTags || []).map(
-          tag => tag.name
-        );
-
-        const content = question.content || "";
-
-        // Fetch recent submissions for this problem.
-        const submissionData = await graphql(headers, {
-          query: `
-            query questionSubmissionList(
-              $offset: Int!
-              $limit: Int!
-              $questionSlug: String!
-            ) {
-              questionSubmissionList(
-                offset: $offset
-                limit: $limit
-                questionSlug: $questionSlug
-              ) {
-                lastKey
-                hasNext
-                submissions {
-                  id
-                  title
-                  titleSlug
-                  statusDisplay
-                  lang
-                  runtime
-                  timestamp
-                }
-              }
-            }
-          `,
-          variables: {
-            offset: 0,
-            limit: 20,
-            questionSlug: titleSlug
-          }
-        });
-
-        const submissionList =
-          submissionData?.data?.questionSubmissionList;
-
-        if (!submissionList?.submissions) {
-          console.warn(
-            `[LeetSync] No submissions returned for ${title}`
-          );
-          continue;
-        }
-
-        const acceptedSubmissions =
-          submissionList.submissions.filter(
-            submission =>
-              submission.statusDisplay === "Accepted"
-          );
-
-        // Fetch source code for every accepted submission.
-        for (const submission of acceptedSubmissions) {
-          try {
-            const codeData = await graphql(headers, {
-              query: `
-                query submissionDetails($submissionId: Int!) {
-                  submissionDetails(submissionId: $submissionId) {
-                    code
-                  }
-                }
-              `,
-              variables: {
-                submissionId: Number(submission.id)
-              }
-            });
-
-            const code =
-              codeData?.data?.submissionDetails?.code;
-
-            if (typeof code !== "string" || !code.trim()) {
-              console.warn(
-                `[LeetSync] Code missing for submission ${submission.id}`
-              );
-              continue;
-            }
-
-            submissions.push({
-              // LeetCode problem ID, used for the directory name.
-              id: problemId,
-              problemId: problemId,
-
-              // Unique submission ID, used for duplicate detection.
-              submissionId: String(submission.id),
-
-              title,
-              slug: titleSlug,
-              titleSlug,
-
-              difficulty,
-              skills,
-              content,
-
-              language: submission.lang,
-              code,
-
-              timestamp: Number(submission.timestamp),
-              status: submission.statusDisplay
-            });
-
-            console.log(
-              `[LeetSync] Retrieved ${title} - submission ${submission.id}`
-            );
-
-          } catch (error) {
-            console.error(
-              `[LeetSync] Failed to fetch code for ${submission.id}:`,
-              error
-            );
-          }
-        }
-
-      } catch (error) {
-        console.error(
-          `[LeetSync] Failed to process ${title}:`,
-          error
-        );
-      }
-    }
-
-    submissions.sort(
-      (a, b) => a.timestamp - b.timestamp
-    );
-
-    console.log(
-      `[LeetSync] Fetch complete. Total accepted submissions: ${submissions.length}`
-    );
-
-    return submissions;
-
-  } catch (error) {
-    console.error("[LeetSync] LeetCode fetch failed:", error);
-    throw error;
   }
-}
 
-async function graphql(headers, body) {
-  const response = await fetch(
-    `${LEETCODE_BASE_URL}/graphql`,
+  const knownIds = new Set(syncedSubmissionIds.map(String));
+
+  const headers = {
+    "Content-Type": "application/json",
+    "x-csrftoken": csrf
+  };
+
+  onProgress({
+    phase: "fetching",
+    current: 0,
+    total: 0,
+    message: "Loading your solved problems..."
+  });
+
+  const problemsResponse = await fetch(
+    `${LEETCODE_URL}/api/problems/all/`,
     {
-      method: "POST",
-      headers,
+      method: "GET",
       credentials: "include",
-      body: JSON.stringify(body)
+      headers
     }
   );
 
-  if (!response.ok) {
+  if (!problemsResponse.ok) {
     throw new Error(
-      `LeetCode GraphQL request failed. HTTP ${response.status}`
+      `Could not fetch LeetCode problems (${problemsResponse.status}).`
     );
+  }
+
+  const problems = await problemsResponse.json();
+
+  const solved = (problems.stat_status_pairs || []).filter(
+    problem => problem.status === "ac"
+  );
+
+  const results = [];
+
+  onProgress({
+    phase: "fetching",
+    current: 0,
+    total: solved.length,
+    message: `Found ${solved.length} solved problems. Checking recent submissions...`
+  });
+
+  for (let index = 0; index < solved.length; index++) {
+    const problem = solved[index];
+    const slug = problem.stat.question__title_slug;
+    const problemId = String(problem.stat.frontend_question_id);
+    const title = problem.stat.question__title;
+
+    onProgress({
+      phase: "fetching",
+      current: index + 1,
+      total: solved.length,
+      problem: title,
+      message: `Checking ${title} (${index + 1}/${solved.length})`
+    });
+
+    try {
+      // Fetch problem description, difficulty and topic tags.
+      const detailsResponse = await graphql(headers, {
+        query: `
+          query questionContent($titleSlug: String!) {
+            question(titleSlug: $titleSlug) {
+              content
+              difficulty
+              topicTags {
+                name
+              }
+            }
+          }
+        `,
+        variables: {
+          titleSlug: slug
+        }
+      });
+
+      const question = detailsResponse?.data?.question;
+
+      if (!question) {
+        console.warn(`Could not load question details: ${slug}`);
+        continue;
+      }
+
+      // Fetch only the 20 most recent submissions.
+      // No pagination and no subsequent page requests.
+      const submissionsResponse = await graphql(headers, {
+        query: `
+          query questionSubmissionList(
+            $questionSlug: String!
+            $offset: Int!
+            $limit: Int!
+          ) {
+            questionSubmissionList(
+              questionSlug: $questionSlug
+              offset: $offset
+              limit: $limit
+            ) {
+              submissions {
+                id
+                title
+                titleSlug
+                statusDisplay
+                lang
+                runtime
+                timestamp
+              }
+            }
+          }
+        `,
+        variables: {
+          questionSlug: slug,
+          offset: 0,
+          limit: 20
+        }
+      });
+
+      const recentSubmissions =
+        submissionsResponse?.data?.questionSubmissionList?.submissions || [];
+
+      const acceptedSubmissions = recentSubmissions.filter(
+        submission => submission.statusDisplay === "Accepted"
+      );
+
+      for (const submission of acceptedSubmissions) {
+        const submissionId = String(submission.id);
+
+        // Already synced to GitHub? Do not download its code again.
+        if (knownIds.has(submissionId)) {
+          continue;
+        }
+
+        // Fetch source code for this individual accepted submission.
+        const codeResponse = await graphql(headers, {
+          query: `
+            query submissionDetails($submissionId: ID!) {
+              submissionDetails(submissionId: $submissionId) {
+                code
+              }
+            }
+          `,
+          variables: {
+            submissionId
+          }
+        });
+
+        const code = codeResponse?.data?.submissionDetails?.code;
+
+        if (typeof code !== "string") {
+          console.warn(
+            `Could not retrieve code for submission ${submissionId}`
+          );
+          continue;
+        }
+
+        results.push({
+          id: problemId,
+          problemId,
+          submissionId,
+          title: submission.title || title,
+          slug,
+          titleSlug: slug,
+          difficulty: question.difficulty,
+          skills: (question.topicTags || []).map(tag => tag.name),
+          content: question.content || "",
+          language: submission.lang,
+          code,
+          timestamp: Number(submission.timestamp),
+          status: submission.statusDisplay
+        });
+
+        // Prevent duplicate work if the same ID appears again.
+        knownIds.add(submissionId);
+      }
+    } catch (error) {
+      console.error(`Could not process ${title}:`, error);
+      // Continue processing the remaining solved problems.
+    }
+  }
+
+  results.sort((a, b) => a.timestamp - b.timestamp);
+
+  onProgress({
+    phase: "fetching_complete",
+    current: solved.length,
+    total: solved.length,
+    message: `Found ${results.length} new accepted submissions.`
+  });
+
+  return results;
+}
+
+async function graphql(headers, body) {
+  const response = await fetch(`${LEETCODE_URL}/graphql`, {
+    method: "POST",
+    credentials: "include",
+    headers,
+    body: JSON.stringify(body)
+  });
+
+  if (!response.ok) {
+    throw new Error(`LeetCode GraphQL request failed: ${response.status}`);
   }
 
   const data = await response.json();
 
   if (data.errors?.length) {
-    throw new Error(
-      data.errors.map(error => error.message).join("; ")
-    );
+    throw new Error(data.errors[0].message || "LeetCode GraphQL error.");
   }
 
   return data;
 }
 
-function getCookie(name) {
+async function getCookie(name) {
   return new Promise((resolve, reject) => {
     chrome.cookies.get(
       {
-        url: LEETCODE_BASE_URL,
+        url: LEETCODE_URL,
         name
       },
       cookie => {
         if (chrome.runtime.lastError) {
-          reject(
-            new Error(chrome.runtime.lastError.message)
-          );
+          reject(new Error(chrome.runtime.lastError.message));
           return;
         }
 
@@ -278,17 +245,4 @@ function getCookie(name) {
       }
     );
   });
-}
-
-function getDifficulty(problem) {
-  switch (problem?.difficulty?.level) {
-    case 1:
-      return "Easy";
-    case 2:
-      return "Medium";
-    case 3:
-      return "Hard";
-    default:
-      return "Unknown";
-  }
 }
