@@ -1,144 +1,482 @@
-<!-- popup.html -->
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeetSync</title>
 
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      width: 310px;
-      padding: 12px;
-      color: #222;
+    :root {
+      color-scheme: light;
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-secondary: #f0f3f9;
+      --text: #182033;
+      --muted: #788196;
+      --border: #e4e8f0;
+      --accent: #6257e8;
+      --accent-hover: #5146d5;
+      --success: #159765;
+      --warning: #c88716;
+      --danger: #d84b55;
+      --shadow: 0 8px 24px rgba(26, 35, 60, 0.06);
     }
 
-    h3 {
-      margin-top: 0;
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #111522;
+      --surface: #1b2232;
+      --surface-secondary: #252d40;
+      --text: #edf0fa;
+      --muted: #a0a9bd;
+      --border: #30394d;
+      --accent: #958cff;
+      --accent-hover: #a9a1ff;
+      --success: #50d5a1;
+      --warning: #f2bd59;
+      --danger: #ff7884;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
     }
 
-    button,
-    select {
-      width: 100%;
-      margin-top: 8px;
-      padding: 9px;
+    * {
       box-sizing: border-box;
     }
 
-    button {
+    body {
+      width: 370px;
+      min-height: 500px;
+      margin: 0;
+      padding: 18px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Arial, sans-serif;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    button, select {
+      font: inherit;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      color: white;
+      font-size: 19px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #766af4, #4b42c7);
+    }
+
+    .brand-name {
+      font-size: 17px;
+      font-weight: 750;
+      letter-spacing: -0.4px;
+    }
+
+    .brand-caption {
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .theme-button {
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: var(--surface);
+      color: var(--text);
       cursor: pointer;
+      font-size: 17px;
     }
 
-    button:disabled {
-      cursor: not-allowed;
-      opacity: 0.6;
+    .panel {
+      padding: 15px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
     }
 
-    .status {
-      margin-top: 12px;
+    .section-label {
+      display: block;
+      margin-bottom: 9px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+    }
+
+    .repo-select {
+      width: 100%;
+      height: 42px;
+      padding: 0 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      outline: none;
+      background: var(--surface-secondary);
+      color: var(--text);
       font-size: 13px;
-      line-height: 1.4;
     }
 
-    .success {
-      color: #16803c;
+    .repo-select:focus {
+      border-color: var(--accent);
     }
 
-    .error {
-      color: #c62828;
-    }
-
-    .progress-container {
+    .sync-button {
+      width: 100%;
+      height: 44px;
       margin-top: 12px;
+      border: none;
+      border-radius: 11px;
+      background: var(--accent);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .sync-button:hover:not(:disabled) {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .sync-button:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+
+    .status-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 15px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--muted);
+    }
+
+    .status-dot.ready {
+      background: var(--success);
+    }
+
+    .status-dot.syncing {
+      background: var(--warning);
+      animation: pulse 1s infinite;
+    }
+
+    .status-dot.failed,
+    .status-dot.auth {
+      background: var(--danger);
+    }
+
+    .status-dot.completed {
+      background: var(--success);
+    }
+
+    @keyframes pulse {
+      50% { opacity: 0.35; }
+    }
+
+    .progress-section {
       display: none;
+      margin-top: 13px;
     }
 
     .progress-track {
-      height: 8px;
       width: 100%;
-      background: #e5e5e5;
-      border-radius: 5px;
+      height: 6px;
       overflow: hidden;
+      border-radius: 10px;
+      background: var(--surface-secondary);
     }
 
     .progress-bar {
-      height: 100%;
       width: 0%;
-      background: #2563eb;
+      height: 100%;
+      border-radius: inherit;
+      background: var(--accent);
       transition: width 0.25s ease;
     }
 
-    .progress-label {
-      font-size: 12px;
-      margin-top: 6px;
-      color: #555;
+    .progress-caption {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 11px;
     }
 
-    .history {
-      margin-top: 18px;
-      border-top: 1px solid #ddd;
-      padding-top: 12px;
+    .summary-heading {
+      margin: 21px 0 10px;
+      font-size: 13px;
+      font-weight: 750;
     }
 
-    .history h4 {
-      margin: 0 0 10px;
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .summary-card {
+      min-width: 0;
+      padding: 12px 9px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: var(--surface);
+    }
+
+    .summary-value {
+      overflow: hidden;
+      font-size: 19px;
+      font-weight: 800;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .summary-label {
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.3;
+    }
+
+    .history-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 21px 0 10px;
+    }
+
+    .history-heading {
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    .history-refresh {
+      border: none;
+      background: transparent;
+      color: var(--accent);
+      font-size: 11px;
+      cursor: pointer;
+    }
+
+    .history-list {
+      padding: 0 13px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: var(--surface);
     }
 
     .history-item {
-      border-bottom: 1px solid #eee;
-      padding: 8px 0;
-      font-size: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .history-item:last-child {
+      border-bottom: none;
+    }
+
+    .history-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
     }
 
     .history-repo {
-      font-weight: bold;
-      word-break: break-word;
+      overflow: hidden;
+      font-size: 12px;
+      font-weight: 700;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .history-status {
+      flex-shrink: 0;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .history-status.success {
+      color: var(--success);
+    }
+
+    .history-status.failed {
+      color: var(--danger);
     }
 
     .history-meta {
-      color: #666;
-      margin-top: 4px;
-      line-height: 1.4;
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 10px;
     }
 
     .empty-history {
+      padding: 18px 0;
+      color: var(--muted);
       font-size: 12px;
-      color: #777;
+      text-align: center;
+    }
+
+    .auth-view {
+      display: none;
+      padding: 28px 18px;
+      text-align: center;
+    }
+
+    .auth-icon {
+      font-size: 34px;
+    }
+
+    .auth-title {
+      margin: 13px 0 7px;
+      font-size: 17px;
+      font-weight: 750;
+    }
+
+    .auth-description {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .login-button {
+      width: 100%;
+      height: 42px;
+      margin-top: 18px;
+      border: none;
+      border-radius: 10px;
+      background: var(--text);
+      color: var(--surface);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .footer {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 10px;
+      text-align: center;
     }
   </style>
 </head>
 
 <body>
-  <h3>LeetSync</h3>
-
-  <div id="auth">
-    <button id="login">Sign in with GitHub</button>
-  </div>
-
-  <div id="app" style="display:none;">
-    <label for="repoSelect">GitHub repository</label>
-    <select id="repoSelect"></select>
-
-    <button id="sync">Sync LeetCode Submissions</button>
-
-    <div id="progressContainer" class="progress-container">
-      <div class="progress-track">
-        <div id="progressBar" class="progress-bar"></div>
-      </div>
-      <div id="progressLabel" class="progress-label">
-        Preparing...
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo">L</div>
+      <div>
+        <div class="brand-name">LeetSync</div>
+        <div class="brand-caption">LeetCode → GitHub</div>
       </div>
     </div>
 
-    <div id="status" class="status"></div>
+    <button
+      id="themeToggle"
+      class="theme-button"
+      type="button"
+      aria-label="Toggle theme"
+      title="Toggle theme"
+    >🌙</button>
+  </header>
 
-    <div class="history">
-      <h4>Recent Sync History</h4>
-      <div id="historyList">
-        <div class="empty-history">Loading history...</div>
+  <main id="app" style="display:none;">
+    <section class="panel">
+      <label class="section-label" for="repoSelect">
+        Destination repository
+      </label>
+
+      <select id="repoSelect" class="repo-select"></select>
+
+      <button id="sync" class="sync-button" type="button">
+        ↻ &nbsp; Sync submissions
+      </button>
+
+      <div class="status-row">
+        <span id="statusDot" class="status-dot ready"></span>
+        <span id="statusText">Ready to sync</span>
       </div>
+
+      <div id="progressContainer" class="progress-section">
+        <div class="progress-track">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+        <div id="progressLabel" class="progress-caption">
+          Preparing...
+        </div>
+      </div>
+    </section>
+
+    <h3 class="summary-heading">Sync overview</h3>
+
+    <section class="summary-grid">
+      <div class="summary-card">
+        <div id="lastSyncValue" class="summary-value">—</div>
+        <div class="summary-label">Last sync</div>
+      </div>
+
+      <div class="summary-card">
+        <div id="uploadedValue" class="summary-value">0</div>
+        <div class="summary-label">Uploaded</div>
+      </div>
+
+      <div class="summary-card">
+        <div id="skippedValue" class="summary-value">0</div>
+        <div class="summary-label">Skipped</div>
+      </div>
+    </section>
+
+    <div class="history-header">
+      <div class="history-heading">Recent activity</div>
+      <button id="refreshHistory" class="history-refresh" type="button">
+        Refresh
+      </button>
     </div>
-  </div>
+
+    <section id="historyList" class="history-list">
+      <div class="empty-history">No sync activity yet.</div>
+    </section>
+
+    <div class="footer">LeetSync · Your coding progress, backed up.</div>
+  </main>
+
+  <section id="authView" class="auth-view">
+    <div class="auth-icon">🔐</div>
+    <div class="auth-title">Connect GitHub</div>
+    <div class="auth-description">
+      Sign in to GitHub to choose a repository and sync your LeetCode
+      submissions.
+    </div>
+    <button id="login" class="login-button" type="button">
+      Continue with GitHub
+    </button>
+    <div id="authMessage" class="status-row"></div>
+  </section>
 
   <script type="module" src="popup.js"></script>
 </body>
